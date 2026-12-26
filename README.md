@@ -1,6 +1,6 @@
 # <center> GVFH Developer
 
-### Olá! meu nome é Gian, sou profissional da área de TI a mais de 15 anos, com experiência em infraestrutura e servidores, estou estudando programação e pretendo migrar desenvolvimento de games, no qual tenho profundo interrese, para isso escolhi a engine Godot, por achar que ela mais se adequa ao meu estilo
+### Olá! Me chamo Gian, sou profissional da área de TI a mais de 15 anos, com experiência em infraestrutura e servidores, estou estudando programação e pretendo migrar para desenvolvimento de aplicativos para empresas. usando flutter/dart, api go, com banco de dados postgresql 
 
 
 ### Conecte-se comigo
