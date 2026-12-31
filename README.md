@@ -38,7 +38,7 @@
 ### <center> GitHub Stats
 
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=gvfh-gamer&theme=blue-green)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=GVFH-Developer&theme=blue-green)
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=gvfh-gamer&layout=compact&theme=blue-green)
 
