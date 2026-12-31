@@ -44,7 +44,6 @@
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=GVFH-Developer&theme=blue-green)
 
-[![Repo Card](https://github-stats-extended.vercel.app/api/pin/?username=GVFH-Developer&repo=dio-lab-open-source&theme=blue-green)](https://github.com/gvfh-gamer/desafioDioTestes)
 
 
 
