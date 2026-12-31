@@ -40,11 +40,11 @@
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=GVFH-Developer&theme=blue-green)
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=gvfh-gamer&layout=compact&theme=blue-green)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=GVFH-Developer&layout=compact&theme=blue-green)
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=gvfh-gamer&theme=blue-green)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=GVFH-Developer&theme=blue-green)
 
-[![Repo Card](https://github-stats-extended.vercel.app/api/pin/?username=gvfh-gamer&repo=dio-lab-open-source&theme=blue-green)](https://github.com/gvfh-gamer/dio-lab-open-source)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin/?username=GVFH-Developer&repo=dio-lab-open-source&theme=blue-green)](https://github.com/gvfh-gamer/dio-lab-open-source)
 
 
 
